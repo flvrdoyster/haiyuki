@@ -403,25 +403,10 @@ a {
 }
 
 #main-wrapper #footer {
-    color: var(--text-3);
-    opacity: 1;
     margin-top: 20px;
     padding: 16px 0 0;
     border-top: 1px solid;
     border-image: linear-gradient(to right, transparent, var(--border), transparent) 1;
-}
-
-#main-wrapper #footer a {
-    color: var(--text-2);
-}
-
-#main-wrapper #footer a:hover {
-    color: var(--text);
-}
-
-#main-wrapper #footer .site-version {
-    color: var(--text-3);
-    letter-spacing: 0.05em;
 }
 
 #main-wrapper #footer .footer-sep {
@@ -517,8 +502,8 @@ a {
         padding: 16px;
     }
 
-    #main-wrapper #footer p {
-        display: inline;
+    #main-wrapper #footer .footer-credits .footer-sep:not(.desktop-only) {
+        display: none;
     }
 }
 

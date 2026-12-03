@@ -1,4 +1,3 @@
-// 단일 소스 버전. 릴리스 시 VERSION만 변경. footer.css 모바일 inline 흐름에서 ' · '가 저작권 구분자 역할.
 (function () {
     'use strict';
 
