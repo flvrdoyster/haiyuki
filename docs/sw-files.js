@@ -1,5 +1,5 @@
 self.SW_FILES = {
- "digest": "fbac5f3140b2ef2c",
+ "digest": "ff179aca20effeae",
  "files": [
   "assets/audio/bgm_00.mp3",
   "assets/audio/bgm_01.mp3",
@@ -215,7 +215,6 @@ self.SW_FILES = {
   "js/core/game.js",
   "js/core/gamepad.js",
   "js/core/input.js",
-  "js/core/install.js",
   "js/core/offline.js",
   "js/core/play-time.js",
   "js/core/rng.js",
