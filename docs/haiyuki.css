@@ -501,10 +501,6 @@ a {
     #main-wrapper #footer {
         padding: 16px;
     }
-
-    #main-wrapper #footer .footer-credits .footer-sep:not(.desktop-only) {
-        display: none;
-    }
 }
 
 #virtual-gamepad {

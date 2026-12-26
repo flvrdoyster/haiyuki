@@ -1,5 +1,5 @@
 self.SW_FILES = {
- "digest": "d5a3fa8defcd5547",
+ "digest": "96e4df94cf2d09b1",
  "files": [
   "assets/audio/bgm_00.mp3",
   "assets/audio/bgm_01.mp3",
